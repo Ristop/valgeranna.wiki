@@ -1,4 +1,4 @@
-#  1. etapp
+### 1. etapp
 * Prototüüp
 * Koodirepositooriumi üles seadmine
 # 2. etapp
