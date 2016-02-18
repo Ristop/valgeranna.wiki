@@ -1,5 +1,6 @@
 ## 1. etapp
-
+* Prototüüp
+* Koodirepositooriumi üles seadmine
 ## 2. etapp
 
 ## 3. etapp
