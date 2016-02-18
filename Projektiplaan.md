@@ -3,6 +3,7 @@
 * Koodirepositooriumi üles seadmine
 
 ### 2. etapp
+* Projektiplaan
 
 ### 3. etapp
 
