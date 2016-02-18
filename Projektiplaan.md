@@ -4,6 +4,7 @@
 
 ### 2. etapp
 * Projektiplaan
+* Rakenduse ülesseadmine testkeskkonda
 
 ### 3. etapp
 
