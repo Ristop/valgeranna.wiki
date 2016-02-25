@@ -22,5 +22,8 @@ Meeskonna ja rolli kirjeldus: (Kuidas te näete et teie meeskonnas rollid jagune
 ### 5. etapp
 
 ### 6. etapp
+* Päringute arvu ja mahu piiramine (6p)
+* Automaattestid (6p)
+* Jõudlustestid (6p)
 
 ### 7. etapp
