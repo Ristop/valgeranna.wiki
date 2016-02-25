@@ -30,7 +30,7 @@ Meeskonna ja rolli kirjeldus
 ### 5. etapp
 * Jooksvad nõuded (12p)
 
-### 6. etapp (18p)
+### 6. etapp (30p)
 * Jooksvad nõuded (12p)
 * Päringute arvu ja mahu piiramine (6p)
 * Automaattestid (6p)
