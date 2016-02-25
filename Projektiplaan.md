@@ -41,9 +41,6 @@ Meeskonna ja rolli kirjeldus
 
 Määramata:
 * Autentimine (ID-kaart) (6p)
-* Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp) (6p)
-* Automaattestid (tähtajaline, 6. etapp) (6p)
-* Jõudlustestid (tähtajaline, 6. etapp) (6p)
 * Andmete surumine (st. data push) (3p)
 * Pangalingi kasutamine (3p)
 * Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (3p)
