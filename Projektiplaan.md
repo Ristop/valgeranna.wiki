@@ -11,11 +11,12 @@ Meeskonna ja rolli kirjeldus
 * Koodirepositooriumi üles seadmine (1p)
 * Boonus (1.5p)
 
-### 2. etapp (25p)
+### 2. etapp (28p)
 * Projektiplaan (6p)
 * Rakenduse ülesseadmine testkeskkonda (6p)
 * Jooksvad nõuded (12p)
 * Andmete salvestamine andmebaasi (1p)
+* Veebilehel sisu esitamine kaardil (3p)
 
 ### 3. etapp
 * Jooksvad nõuded (12p)
