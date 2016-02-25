@@ -2,8 +2,8 @@ Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada
 * Tehnoloogiad: 
 * Keeled: HTML, PHP, CSS, MySQL
 
-Meeskonna ja rolli kirjeldus: (Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega meeskonnas? Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt? Kes on projekti juht? Või eksperimenteerite ilma juhita? Kuidas jaotate ülesandeid? Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?)
-* vastus
+Meeskonna ja rolli kirjeldus
+* Meie meeskonnas jagunevad rollid võrdselt: esialgse plaani järgi jaotame ülesanded omavahel ära, kõik tegelevad oma osa välimuse ja loogikaga. Projketi juht on Risto Pärnapuu (KUI SA SELLEGA NÕUS OLED), kuna tema omab enim infot selle kohta, mida klient meilt ootab ja mida ta veebirakenduselt soovib. Igas etapis jaotame ülesanded võrdselt (vastavalt inimeste soovile). Kõik teevad iganädalaselt tööd, vastavalt sellele, millised ja kui palju ülesandeid tal on. Igaüks arendab projekti kodus, kokku saame nädalas korra, et arutada asjad üle ja panna taas paika järgmised sammud. Enamus suhtlus toimub siiski Interneti vahendusel.
 
 
 ### 1. etapp (5.5p)
