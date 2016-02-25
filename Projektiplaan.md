@@ -11,25 +11,26 @@ Meeskonna ja rolli kirjeldus: (Kuidas te näete et teie meeskonnas rollid jagune
 * Koodirepositooriumi üles seadmine (1p)
 * Boonus (1.5p)
 
-### 2. etapp (25p)
+### 2. etapp (24p)
 * Projektiplaan (6p)
 * Rakenduse ülesseadmine testkeskkonda (6p)
-* Jooksvad nõuded (13p)
+* Jooksvad nõuded (12p)
 
 ### 3. etapp
-* Jooksvad nõuded (13p)
+* Jooksvad nõuded (12p)
 
 ### 4. etapp
-* Jooksvad nõuded (13p)
+* Jooksvad nõuded (12p)
 
 ### 5. etapp
-* Jooksvad nõuded (13p)
+* Jooksvad nõuded (12p)
 
 ### 6. etapp (18p)
-* Jooksvad nõuded (13p)
+* Jooksvad nõuded (12p)
 * Päringute arvu ja mahu piiramine (6p)
 * Automaattestid (6p)
 * Jõudlustestid (6p)
 
+Kokku:
 ### 7. etapp
 * Jooksvad nõuded (13p)
