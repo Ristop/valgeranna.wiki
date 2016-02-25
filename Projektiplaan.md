@@ -10,9 +10,10 @@ Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te tee
 
 
 
-### 1. etapp (4p)
+### 1. etapp (5.5p)
 * Prototüüp (3p)
 * Koodirepositooriumi üles seadmine (1p)
+* Boonus (1.5p)
 
 ### 2. etapp (12p)
 * Projektiplaan (6p)
