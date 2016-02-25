@@ -18,16 +18,16 @@ Meeskonna ja rolli kirjeldus
 * Andmete salvestamine andmebaasi (1p)
 * Veebilehel sisu esitamine kaardil (3p)
 
-### 3. etapp
+### 3. etapp (14p)
 * Jooksvad nõuded (12p)
 * Andmebaasi andmete esitamine (1p)
 * Agregeeritud andmete esitamine (1p)
 * 
 
-### 4. etapp
+### 4. etapp (12p)
 * Jooksvad nõuded (12p)
 
-### 5. etapp
+### 5. etapp (12p)
 * Jooksvad nõuded (12p)
 
 ### 6. etapp (30p)
@@ -36,8 +36,8 @@ Meeskonna ja rolli kirjeldus
 * Automaattestid (6p)
 * Jõudlustestid (6p)
 
-### 7. etapp
-* Jooksvad nõuded (13p)
+### 7. etapp (12p)
+* Jooksvad nõuded (12p)
 
 Määramata:
 * Autentimine (ID-kaart) (6p)
