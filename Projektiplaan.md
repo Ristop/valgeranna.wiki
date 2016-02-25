@@ -32,6 +32,5 @@ Meeskonna ja rolli kirjeldus
 * Automaattestid (6p)
 * Jõudlustestid (6p)
 
-Kokku:
 ### 7. etapp
 * Jooksvad nõuded (13p)
