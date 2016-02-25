@@ -10,13 +10,13 @@ Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te tee
 
 
 
-### 1. etapp
-* Prototüüp
-* Koodirepositooriumi üles seadmine
+### 1. etapp (4p)
+* Prototüüp (3p)
+* Koodirepositooriumi üles seadmine (1p)
 
-### 2. etapp
-* Projektiplaan
-* Rakenduse ülesseadmine testkeskkonda
+### 2. etapp (12p)
+* Projektiplaan (6p)
+* Rakenduse ülesseadmine testkeskkonda (6p)
 
 ### 3. etapp
 
