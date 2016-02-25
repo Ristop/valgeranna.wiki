@@ -45,7 +45,6 @@ Määramata:
 * Pangalingi kasutamine (3p)
 * Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (3p)
 * AJAX kasutamine (3p)
-* Veebilehel sisu esitamine kaardil (3p)
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
 * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
 mitmekeelne kasutajaliides
