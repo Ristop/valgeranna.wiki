@@ -52,3 +52,4 @@ Meeskonna ja rolli kirjeldus
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
 * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3p)
+* Funktsionaalsus (5p)
