@@ -53,3 +53,5 @@ Meeskonna ja rolli kirjeldus
 * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3p)
 * Funktsionaalsus (5p)
+
+**KOKKU: 154.5**
