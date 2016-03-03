@@ -47,7 +47,7 @@ Meeskonna ja rolli kirjeldus
 * Automaattestid (6p)
 * Jõudlustestid (6p)
 
-### 7. etapp (21p)
+### 7. etapp (26p)
 * Jooksvad nõuded (12p)
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
 * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
