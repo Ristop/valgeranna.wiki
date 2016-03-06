@@ -1,5 +1,5 @@
 Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada
-* Tehnoloogiad: 
+* Tehnoloogiad: PhpStorm, Composer, Laravel
 * Keeled: HTML, PHP, CSS, MySQL
 
 Meeskonna ja rolli kirjeldus
@@ -11,20 +11,20 @@ Meeskonna ja rolli kirjeldus
 * Koodirepositooriumi üles seadmine (1p)
 * Boonus (1.5p)
 
-### 2. etapp (28p)
+### 2. etapp (27p)
 * Projektiplaan (6p)
 * Rakenduse ülesseadmine testkeskkonda (6p)
 * Jooksvad nõuded (12p)
-* Andmete salvestamine andmebaasi (1p)
 * Veebilehel sisu esitamine kaardil (3p)
 
-### 3. etapp (19p)
+### 3. etapp (20p)
 * Jooksvad nõuded (12p)
 * Andmebaasi andmete esitamine (1p)
 * Agregeeritud andmete esitamine (1p)
 * Mitmekeelne kasutajaliides (3p)
 * Interaktiivne ehk rakendusesisene abiinfo (1p)
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust) (1p)
+* Andmete salvestamine andmebaasi (1p)
 
 ### 4. etapp (22p)
 * Jooksvad nõuded (12p)
