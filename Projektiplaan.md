@@ -49,6 +49,7 @@ Meeskonna ja rolli kirjeldus
 * Automaattestid (6p)
 * Jõudlustestid (6p)
 
-+ Funktsionaalsus (5p), jooksvad nõuded (12p) * 2 (5. etapp, 7. etapp)
+
+Lisaks funktsionaalsus (5p), jooksvad nõuded (12p) * 2 (5. etapp, 7. etapp)
 
 **KOKKU: 156**
