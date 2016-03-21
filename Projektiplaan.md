@@ -11,11 +11,12 @@ Meeskonna ja rolli kirjeldus
 * Koodirepositooriumi üles seadmine (1p)
 * Boonus (1.5p)
 
-### 2. etapp (27p)
+### 2. etapp (28.5p)
 * Projektiplaan (6p)
 * Rakenduse ülesseadmine testkeskkonda (6p)
 * Jooksvad nõuded (12p)
 * Veebilehel sisu esitamine kaardil (3p)
+* Boonus (1.5p)
 
 ### 3. etapp (24p)
 * Jooksvad nõuded (12p)
@@ -54,4 +55,4 @@ Meeskonna ja rolli kirjeldus
 * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
 * Funktsionaalsus (5p)
 
-**KOKKU: 154.5**
+**KOKKU: 156**
