@@ -17,7 +17,7 @@ Meeskonna ja rolli kirjeldus
 * Jooksvad nõuded (12p)
 * Veebilehel sisu esitamine kaardil (3p)
 
-### 3. etapp (20p)
+### 3. etapp (24p)
 * Jooksvad nõuded (12p)
 * Andmebaasi andmete esitamine (1p)
 * Agregeeritud andmete esitamine (1p)
@@ -25,14 +25,15 @@ Meeskonna ja rolli kirjeldus
 * Interaktiivne ehk rakendusesisene abiinfo (1p)
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (Soovitatud raamat: JavaScript: The Good Parts - võimalik laenutada ka kooli raamatukogust) (1p)
 * Andmete salvestamine andmebaasi (1p)
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1p)
+* Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3p)
 
-### 4. etapp (22p)
+### 4. etapp (21p)
 * Jooksvad nõuded (12p)
 * Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (3p)
 * Pangalingi kasutamine (3p)
 * Leheosade hilisem laadimine (1p)
 * AJAX viited (bookmarks) (1p)
-* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1p)
 * CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1p)
 
 ### 5. etapp (24p)
@@ -47,11 +48,10 @@ Meeskonna ja rolli kirjeldus
 * Automaattestid (6p)
 * Jõudlustestid (6p)
 
-### 7. etapp (26p)
+### 7. etapp (23p)
 * Jooksvad nõuded (12p)
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
 * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
-* Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3p)
 * Funktsionaalsus (5p)
 
 **KOKKU: 154.5**
