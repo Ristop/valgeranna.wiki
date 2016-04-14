@@ -18,8 +18,8 @@ Meeskonna ja rolli kirjeldus
 * Veebilehel sisu esitamine kaardil (4.2p)
 * Boonus (1.5p)
 
-### 3. etapp (26.4p)
-* Jooksvad nõuded (12p)
+### 3. etapp (22.4p)
+* Jooksvad nõuded (8p)
 * Andmebaasi andmete esitamine (1.2p)
 * Agregeeritud andmete esitamine (1.2p)
 * Mitmekeelne kasutajaliides (3.6p)
@@ -29,8 +29,8 @@ Meeskonna ja rolli kirjeldus
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1.2p)
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3.6p)
 
-### 4. etapp (29p)
-* Jooksvad nõuded (12p)
+### 4. etapp (25p)
+* Jooksvad nõuded (8p)
 * Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (3p)
 * Pangalingi kasutamine (3p)
 * Leheosade hilisem laadimine (1p)
@@ -40,7 +40,7 @@ Meeskonna ja rolli kirjeldus
 * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
 
 ### 5. etapp (21p)
-* Jooksvad nõuded (12p)
+* Jooksvad nõuded (8p)
 * Autentimine (ID-kaart) (6p)
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
 
