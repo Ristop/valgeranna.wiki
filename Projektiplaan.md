@@ -39,7 +39,7 @@ Meeskonna ja rolli kirjeldus
 * AJAX kasutamine (3p)
 * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
 
-### 5. etapp (15.2p
+### 5. etapp (15.2p)
 * Jooksvad nõuded (8p)
 * Autentimine (ID-kaart) (4.8p)
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (2.4p)
@@ -53,4 +53,4 @@ Meeskonna ja rolli kirjeldus
 
 Lisaks funktsionaalsus (5p), jooksvad nõuded (8p) (7. etapp)
 
-**KOKKU: 156**
+**KOKKU: 136.3**
