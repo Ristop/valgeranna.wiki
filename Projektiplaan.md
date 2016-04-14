@@ -41,16 +41,16 @@ Meeskonna ja rolli kirjeldus
 
 ### 5. etapp (21p)
 * Jooksvad nõuded (8p)
-* Autentimine (ID-kaart) (6p)
-* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
+* Autentimine (ID-kaart) (4.8p)
+* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (2.4p)
 
 ### 6. etapp (30p)
-* Jooksvad nõuded (12p)
+* Jooksvad nõuded (8p)
 * Päringute arvu ja mahu piiramine (6p)
 * Automaattestid (6p)
 * Jõudlustestid (6p)
 
 
-Lisaks funktsionaalsus (5p), jooksvad nõuded (12p) (7. etapp)
+Lisaks funktsionaalsus (5p), jooksvad nõuded (8p) (7. etapp)
 
 **KOKKU: 156**
