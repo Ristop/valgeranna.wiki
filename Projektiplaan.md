@@ -29,7 +29,7 @@ Meeskonna ja rolli kirjeldus
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1.2p)
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3.6p)
 
-### 4. etapp (25p)
+### 4. etapp (27.25p)
 * Jooksvad nõuded (8p)
 * Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) (3p)
 * Pangalingi kasutamine (3p)
@@ -38,6 +38,7 @@ Meeskonna ja rolli kirjeldus
 * Andmete surumine (st. data push) (3p)
 * AJAX kasutamine (3p)
 * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
+* Boonus (2.25p)
 
 ### 5. etapp (15.2p)
 * Jooksvad nõuded (8p)
@@ -56,5 +57,5 @@ Meeskonna ja rolli kirjeldus
 
 Lisaks funktsionaalsus (5p)
 
-**KOKKU: 136.3**
-**Igaühele 45.4**
+**KOKKU: 138.55**
+**Igaühele 46**
