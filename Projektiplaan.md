@@ -44,7 +44,7 @@ Meeskonna ja rolli kirjeldus
 * Jooksvad nõuded (8p)
 * Autentimine (ID-kaart) (4.8p)
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (2.4p)
-* CDN failide test (0.8p)?
+* CDN failide test (0.8p)
 
 ### 6. etapp (26p)
 * Jooksvad nõuded (8p)
