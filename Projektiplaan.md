@@ -56,5 +56,5 @@ Meeskonna ja rolli kirjeldus
 
 Lisaks funktsionaalsus (5p)
 
-**KOKKU: 138.55**
-**Igaühele 46**
+**KOKKU: 133.75**
+**Igaühele 44.5p**
