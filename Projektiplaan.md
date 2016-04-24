@@ -40,9 +40,8 @@ Meeskonna ja rolli kirjeldus
 * XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) (3p)
 * Boonus (2.25p)
 
-### 5. etapp (15.2p)
+### 5. etapp (10.4p)
 * Jooksvad nõuded (8p)
-* Autentimine (ID-kaart) (4.8p)
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (2.4p)
 * CDN failide test (0.8p)
 
