@@ -10,15 +10,15 @@ Päringud: <br />
 ![Before](https://github.com/Ristop/valgeranna/blob/master/Before.PNG)
 <br /><br />
 **Soovitused:**<br />
-Mida tuleks parandada:<br />
+<u>Mida tuleks parandada:</u><br />
 •	Eliminate render-blocking JavaScript and CSS in above-the-fold content <br/>
-•	Reduce server response time <br/><br/>
+•	Reduce server response time <br/>
 
-Mida võiks parandada: <br/>
+<u>Mida võiks parandada:</u><br/>
 •	Optimize images – Lipu pildid tuleks optimeerida. <br/>
 •	Minify JavaScript – Tuleks minimeerida failid jquery.magnific-popup.js ja jquery.jscroll.js<br/>
 •	Minify CSS – Tuleks minimeerida faili bootstrap.css<br/><br/>
-Mida võiks parandada, et User experience'i tõsta: <br/>
+<u>Mida võiks parandada, et User experience'i tõsta:</u> <br/>
 •	Size tap targets appropriately – Menüü elemendid on üsna väiksed lähedal üksteisele – Ei leia, et menüü elemendit oleksid liiga väiksed või, et neid oleks nutiseadmest halb vajutada. Oleme üritanud nad disainida selliselt, et ka nutiseadmes oleks mugav kasutada. <br/><br/>
 
 **Tehtud parandused:**<br/>
