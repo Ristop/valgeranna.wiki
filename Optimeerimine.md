@@ -7,7 +7,7 @@ Kiirus - 61/100 <br />
 User experience - 96/100 <br />
 Desktop - 77/100 <br />
 Päringud: <br />
-_pilt.._
+![Before](https://github.com/Ristop/valgeranna/blob/master/Before.PNG)
 <br /><br />
 **Soovitused:**<br />
 Mida tuleks parandada:<br />
@@ -32,4 +32,4 @@ Kiirus - 64/100 <br/>
 User Experience - 96/100 <br/>
 Desktop - 79/100 <br/>
 Päringud: <br/>
-_Pilt.._
+![After](https://github.com/Ristop/valgeranna/blob/master/After.PNG)
