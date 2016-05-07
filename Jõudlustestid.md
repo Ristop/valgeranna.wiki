@@ -5,6 +5,8 @@ Test kestis 5 minutit, mille jooksul tõsteti virtuaalkasutajate arvu stabiilsel
 Rohelise joonega on märgitud laadimisaeg ning sinise joonega kasutajate arv.
 ![Kasutajad, laadimisaeg](https://www.upload.ee/image/5789550/auto_generated_from_valgeranna.azurewebsites.net.png)
 
+Kõik testid peale ühe läksid läbi. Päringuid tehti järgmistele URL-dele:
+
 ![URL1](https://www.upload.ee/image/5789630/url1.png)
 
 ![URL2](https://www.upload.ee/image/5789632/url2.png)
