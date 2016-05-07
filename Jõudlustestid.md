@@ -1,1 +1,1 @@
-Lahendus tuleb katta jõudlustestidega mis simuleerivad 20 samaaegset kasutajat, kes teostavad iga 10 sekundi tagant mõne seisundit mittemuutva operatsiooni
+![Pilt](https://www.upload.ee/image/5789550/auto_generated_from_valgeranna.azurewebsites.net.png)
