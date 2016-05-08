@@ -11,7 +11,7 @@ Kõik testid peale ühe läksid läbi. Päringuid tehti järgmistele URL-dele:
 
 ![URL2](https://www.upload.ee/image/5789632/url2.png)
 
-Lisaks kasutasime ka vahendit Apache JMeter. Testidest tuli selgelt välja, et testkeskkond muutub koormuse all liiga aeglaseks.
+Lisaks kasutasime ka vahendit Apache JMeter. Testidest tuli selgelt välja, et testkeskkond muutub koormuse all liiga aeglaseks. Testid väljendavad selgelt, et postituste ning pealehe laadimised võtavad rohkem aega, kuna andmed saadakse andmebaasist.
 
 ![apache1](https://www.upload.ee/image/5792071/apache1.png)
 
