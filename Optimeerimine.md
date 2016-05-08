@@ -11,8 +11,8 @@ Päringud: <br />
 <br /><br />
 **Soovitused:**<br />
 <u>Mida tuleks parandada:</u><br />
-•	Eliminate render-blocking JavaScript and CSS in above-the-fold content <br/>
-•	Reduce server response time <br/>
+•	Eliminate render-blocking JavaScript and CSS in above-the-fold content<br/>
+•	Reduce server response time - Soovitati css failid kokku panna, et vähem requeste oleks. Ei leidnud, et see muudatus oleks oluliselt meie lehte paremaks teinud ning seetõttu ei viinud seda muudatust käiku. <br/>
 
 <u>Mida võiks parandada:</u><br/>
 •	Optimize images – Lipu pildid tuleks optimeerida. <br/>
