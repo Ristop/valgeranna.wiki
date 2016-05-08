@@ -13,4 +13,8 @@ Kõik testid peale ühe läksid läbi. Päringuid tehti järgmistele URL-dele:
 
 ![apache1](https://www.upload.ee/image/5792071/apache1.png)
 
+[Link suuremale pildile](https://www.upload.ee/image/5792071/apache1.png)
+
 ![apache2](https://www.upload.ee/image/5792072/test2.png)
+
+[Link suuremale pildile](https://www.upload.ee/image/5792072/test2.png)
