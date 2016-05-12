@@ -58,4 +58,4 @@ Lisaks funktsionaalsus (5p)
 
 **KOKKU: 153.55**
 
-**Igaühele 51.1p**
+**Igaühele 50**
